@@ -1,0 +1,8 @@
+{
+  "name": "Remix KlangAI — คลังภาพอัจฉริยะและค้นหาด้วย AI",
+  "description": "เว็บแอปพลิเคชันจัดการและค้นหารูปภาพอัจฉริยะบนมือถือ วิเคราะห์ OCR ภาษาไทย-อังกฤษ วัตถุ เอกสาร สลิปโอนเงิน และคำอธิบายภาพอัตโนมัติด้วย Gemini AI พร้อมเก็บข้อมูลในเครื่องแบบ PWA",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

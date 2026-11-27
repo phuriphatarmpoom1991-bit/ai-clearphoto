@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>KlangAI — คลังภาพอัจฉริยะและค้นหาด้วย AI</title>
+    <meta
+      name="description"
+      content="เว็บแอปพลิเคชันจัดการและค้นหารูปภาพอัจฉริยะบนมือถือ วิเคราะห์ OCR ภาษาไทย-อังกฤษ สลิปโอนเงิน QR Code เอกสาร และคำอธิบายภาพอัตโนมัติด้วย Gemini AI"
+    />
+    <meta property="og:title" content="KlangAI — คลังภาพอัจฉริยะและค้นหาด้วย AI" />
+    <meta
+      property="og:description"
+      content="จัดการและค้นหารูปภาพด้วยภาษาธรรมชาติ อ่านข้อความ OCR สลิปโอนเงิน QR Code และเอกสารอัตโนมัติด้วย Gemini AI"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F8F9FB" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="KlangAI" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('klangai_theme_pref');
+          var isDark =
+            pref === 'dark' ||
+            ((!pref || pref === 'system') &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) document.documentElement.classList.add('dark');
+          else document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8F9FB] text-[#111827] antialiased selection:bg-blue-600/20 selection:text-blue-900 dark:bg-[#0B0E14] dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
